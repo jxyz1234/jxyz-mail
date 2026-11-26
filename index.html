@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jxyz Mail</title>
+<style>
+  :root { --bg: #0d1017; --fg: #e8ecf3; --dim: #9aa4b5; --acc: #4f8cff; --line: #222a38; }
+  @media (prefers-color-scheme: light) { :root { --bg: #f7f8fb; --fg: #151a23; --dim: #566173; --acc: #2f6be0; --line: #dde2ea; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 16px 64px; }
+  h1 { font-size: 30px; letter-spacing: .04em; margin: 0 0 6px; }
+  h2 { font-size: 19px; margin: 40px 0 8px; padding-top: 20px; border-top: 1px solid var(--line); }
+  p, li { color: var(--dim); } b { color: var(--fg); } a { color: var(--acc); }
+  small { color: var(--dim); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Jxyz Mail</h1>
+  <small>A personal desktop app · last updated November 26, 2026</small>
+
+  <p>Jxyz Mail is the mail page of <b>Jxyz</b>, a private desktop app for Windows made for one person's own use. It is not sold or offered to the public. It connects to that person's own Gmail accounts to sort new mail, flag what's important, clean up old mail they approve, unsubscribe from senders they pick, and send replies only when they press Send.</p>
+
+  <h2 id="privacy">Privacy policy</h2>
+  <p><b>What it reads.</b> With your permission, Jxyz reads your Gmail messages' sender, subject, labels and a short preview, and the full text of an email only when you open it in the app.</p>
+  <p><b>What it changes.</b> It adds labels, archives, trashes, reports spam, or sends a reply only after you set it up or approve it in the app. Every cleanup can be undone from the app.</p>
+  <p><b>Where your data goes.</b> Everything stays on your own computer. Your Google sign-in is stored encrypted on your PC. Jxyz has no server, no database, no ads and no tracking, and it never sells or shares your data. To decide which emails are important, Jxyz can send a sender name, subject and short preview to the Claude AI assistant you run on your own computer; nothing else is sent anywhere.</p>
+  <p><b>Google user data.</b> Jxyz's use and transfer of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Gmail data is used only to show and organize your own mail in the app, is not used for advertising, and is not used to train AI models.</p>
+  <p><b>Removing access.</b> Remove an account in the app (right-click it), or remove Jxyz at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Deleting the app's folder on your PC deletes everything it stored.</p>
+
+  <h2 id="terms">Terms</h2>
+  <p>Jxyz is a personal tool provided as is, with no warranty. Use it only with your own accounts.</p>
+
+  <h2>Contact</h2>
+  <p>Questions: <a href="https://github.com/jxyz1234/jxyz-mail/issues">open an issue on GitHub</a>.</p>
+</main>
+</body>
+</html>
